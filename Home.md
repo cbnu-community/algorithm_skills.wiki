@@ -5,7 +5,7 @@
 ** Git-flow를 베이스로 하되, 약간 변형해서 사용했습니다.
 ![이미지없음](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2Fd0jlEM%2FbtqHT0ytaml%2F3dJEdK8KNUQxPZzjzKjZo1%2Fimg.jpg)
 
-# 사용 브랜치 정리
+## 사용 브랜치 정리
 
 ※참조 :
 
@@ -16,8 +16,6 @@ Git-flow를 사용했을 때 작업을 어떻게 하는지 살펴보기 전에 �
 - feature : 기능을 개발하는 브랜치
 - release : 이번 출시 버전을 준비하는 브랜치
 - hotfix : 출시 버전에서 발생한 버그를 수정 하는 브랜치
-
----
 
 ## main repository
 |브랜치이름|설명|
@@ -33,6 +31,7 @@ Git-flow를 사용했을 때 작업을 어떻게 하는지 살펴보기 전에 �
 |master|테스트3|
 |feature-name|테스트3|
 
+---
 ## 구조
 
 - 구조 : feature(origin) > develop(upstream) > master(upstream) > gh-pages(upstream)
