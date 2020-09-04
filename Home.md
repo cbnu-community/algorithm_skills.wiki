@@ -17,17 +17,17 @@ Git-flow를 사용했을 때 작업을 어떻게 하는지 살펴보기 전에 �
 - release : 이번 출시 버전을 준비하는 브랜치
 - hotfix : 출시 버전에서 발생한 버그를 수정 하는 브랜치
 
-## main repository
+### main repository
 |브랜치이름|설명|
-|------|---|
+|:------:|:---:|
 |main|테스트3|
 |gh-pages|테스트3|
 |develop|테스트3|
 |design|테스트|
 
-## fork한 repository
+### fork한 repository
 |브랜치이름|설명|
-|------|---|
+|:------:|:---:|
 |master|테스트3|
 |feature-name|테스트3|
 
