@@ -1,9 +1,11 @@
 # **브랜칭 전략**
 
----
+** Git-flow를 베이스로 하되, 약간 변형해서 사용했습니다.  
+<br />
+<br />
+<br />
 
-** Git-flow를 베이스로 하되, 약간 변형해서 사용했습니다.
-![이미지없음](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2Fd0jlEM%2FbtqHT0ytaml%2F3dJEdK8KNUQxPZzjzKjZo1%2Fimg.jpg)
+<img alt="이미지 없음" src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2Fd0jlEM%2FbtqHT0ytaml%2F3dJEdK8KNUQxPZzjzKjZo1%2Fimg.jpg" width="60%">
 
 ## 사용 브랜치 정리
 
