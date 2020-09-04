@@ -1,6 +1,3 @@
-Welcome to the algorithm_skills wiki!
-
-
 # **브랜칭 전략**
 
 ---
@@ -39,6 +36,16 @@ Git-flow를 사용했을 때 작업을 어떻게 하는지 살펴보기 전에 �
 
 ---
 
-[main repository](https://www.notion.so/a6e9590213dc43499d0dea78e984b908)
+## main repository
+|브랜치이름|설명|
+|------|---|
+|main|테스트3|
+|gh-pages|테스트3|
+|develop|테스트3|
+|design|테스트|
 
-[fork한 repository](https://www.notion.so/e4ae3e6f695e4838b47058b29d905ce9)
+## fork한 repository
+|브랜치이름|설명|
+|------|---|
+|master|테스트3|
+|feature-name|테스트3|
