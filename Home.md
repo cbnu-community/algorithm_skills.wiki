@@ -32,7 +32,7 @@
 - develop와 master가 base가 된다.
 - upstream 레포지토리에서는 기능 구현이 완료된 사항만 반영한다.
 - 그 외 기능 구현 작업은 origin 레포지토리에서 구현 후 upstream레포지토리에 반영한다.
-- rebase 혹은 cherry-pick 을 사용하여 충돌이 안나게 작업 후 PR 을 보낸다
+- rebase 혹은 cherry-pick 을 사용하여 충돌이 나지않게 작업 후 PR 을 보낸다
 
 1. master에서 develop을 분기한다.
 2. 이슈가 발생하면 upstream 레포지토리에 이슈를 등록한다.
